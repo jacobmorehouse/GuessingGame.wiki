@@ -1,0 +1,1 @@
+A simple number guessing game that defines the range of number (starting with 1 through 10), and allows the user to guess the randomly generated number. 
